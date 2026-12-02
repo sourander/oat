@@ -14,7 +14,6 @@ import {
   criterion_loppuraportti,
   criterion_demot,
   criterion_tulokset,
-  criterion_itse_ja_vertaisarviointi,
 } from "./oat-aiproject/ai_project_all";
 
 import {
@@ -71,11 +70,10 @@ const project2ML: OatGradeType = {
   opintojaksokohtaisesta kriteeristä sekä kaikille projektiopintojaksoille yhteisistä
   loppuraportin, demojen, tulosten sekä itse- ja vertaisarvioinnin kriteereistä.`,
   numerical_criteria: [
-    { ...criterion_project2_unique, weight: 20 },
-    { ...criterion_loppuraportti, weight: 20 },
+    { ...criterion_project2_unique, weight: 30 },
+    { ...criterion_loppuraportti, weight: 30 },
     { ...criterion_demot, weight: 20 },
     { ...criterion_tulokset, weight: 20 },
-    { ...criterion_itse_ja_vertaisarviointi, weight: 20 },
   ],
 };
 
@@ -87,11 +85,10 @@ const aiProject: OatGradeType = {
   muilla keinoin. Raportoinnissa on tällöin suositeltavaa käyttää dummy-dataa, joka muistuttaa
   rakenteeltaan alkuperäistä dataa paljastamatta salassa pidettäviä yksityiskohtia.`,
   numerical_criteria: [
-    { ...criterion_ai_asiakasprojekti_unique, weight: 20 },
-    { ...criterion_loppuraportti, weight: 20 },
+    { ...criterion_ai_asiakasprojekti_unique, weight: 30 },
+    { ...criterion_loppuraportti, weight: 30 },
     { ...criterion_demot, weight: 20 },
     { ...criterion_tulokset, weight: 20 },
-    { ...criterion_itse_ja_vertaisarviointi, weight: 20 },
   ],
 };
 

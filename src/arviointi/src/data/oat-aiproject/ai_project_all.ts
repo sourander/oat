@@ -12,7 +12,7 @@ const criterion_loppuraportti: NumericalCriteria = {
   description: `Loppuraportin tulee noudattaa raportointiohjeistusta. Raportissa käytetyn
   kielen, rakenteen, ulkoasun ja lähdeviittaustekniikan tulee muodostaa selkeä,
   johdonmukainen ja huoliteltu kokonaisuus.`,
-  weight: 20,
+  weight: 30,
   options: [
     {
       grade: 0,
@@ -53,9 +53,9 @@ const criterion_demot: NumericalCriteria = {
   id: "criterion_demot",
   title: "Demot",
   description: `Demoesityksissä esitellään kehitettävä tai valmis tuote toiminnassa.
-  Esitysten tulee olla havainnollisia, kohderyhmälle suunnattuja ja opiskelijan
+  Esitysten tulee olla havainnollisia, kohderyhmälle suunnattuja ja opiskelijaryhmän
   asiantuntijuutta tukevia.`,
-  weight: 20,
+  weight: 30,
   options: [
     {
       grade: 0,
@@ -63,7 +63,7 @@ const criterion_demot: NumericalCriteria = {
     },
     {
       grade: 1,
-      desc: "Opiskelija on pitänyt demoesitykset.",
+      desc: "Tiimi on pitänyt demoesitykset.",
     },
     {
       grade: 2,
@@ -81,7 +81,7 @@ const criterion_demot: NumericalCriteria = {
     {
       grade: 5,
       desc: `Demoesitykset ovat vakuuttavia ja tuovat opiskelijan asiantuntijuuden hyvin
-      esiin. Opiskelija osoittaa esityksessään kriittistä ajattelua ja kykyä liittää
+      esiin. Ryhmän jäsenet osoittavat esityksissään kriittistä ajattelua ja kykyä liittää
       oman työnsä alan kehittämiseen. Demoihin sisällytetty kehitettävän tai valmiin
       tuotteen toiminnan esittely on ammattimaista ja tukee vahvasti esityksen
       kokonaisuutta.`,
@@ -137,45 +137,4 @@ const criterion_tulokset: NumericalCriteria = {
   ],
 };
 
-const criterion_itse_ja_vertaisarviointi: NumericalCriteria = {
-  id: "criterion_itse_ja_vertaisarviointi",
-  title: "Itse- ja vertaisarviointi",
-  description: `Opiskelijan tulee arvioida omaa ja muiden ryhmän jäsenten roolia,
-  osaamista ja osaamisen kehittymistä projektissa sekä perustella antamansa arvosanat.`,
-  weight: 20,
-  options: [
-    {
-      grade: 0,
-      desc: "Arvosanan 1 kriteerit eivät täyty tai työtunnit alittavat minimivaatimuksen.",
-    },
-    {
-      grade: 1,
-      desc: "Opiskelija on laatinut itse- ja vertaisarvioinnin.",
-    },
-    {
-      grade: 2,
-      desc: intermediateGradeDescription(1, 3),
-    },
-    {
-      grade: 3,
-      desc: `Opiskelija kykenee arvioimaan omaa ja muiden ryhmän jäsenten roolia
-      projektissa. Itse- ja vertaisarvioinnissa annetut arvosanat on perusteltu.`,
-    },
-    {
-      grade: 4,
-      desc: intermediateGradeDescription(3, 5),
-    },
-    {
-      grade: 5,
-      desc: `Opiskelija arvioi sekä oman että muiden projektiin osallistuneiden
-      opiskelijoiden osaamisen kehittymistä monipuolisesti ja kriittisesti.`,
-    },
-  ],
-};
-
-export {
-  criterion_loppuraportti,
-  criterion_demot,
-  criterion_tulokset,
-  criterion_itse_ja_vertaisarviointi,
-};
+export { criterion_loppuraportti, criterion_demot, criterion_tulokset };
